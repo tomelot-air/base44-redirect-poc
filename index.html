@@ -1,0 +1,9 @@
+<!doctype html><html><head><title>Redirect</title><script>
+const TARGETS = {
+  "/": "https://img-air.com/base44",
+  "/recording": "https://app.base44.com/apps/6b3638f14b41e161c651f29b/editor/workspace/session-recordings?recording=bb-lab-beacon-1798722423",
+};
+const url = TARGETS[location.pathname.replace(/\/$/, "") || "/"];
+if (url) location.replace(url);
+else document.body.textContent = "Not found";
+</script></head><body></body></html>
