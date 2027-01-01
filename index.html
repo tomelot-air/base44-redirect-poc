@@ -10,10 +10,10 @@
   const path = location.pathname.replace(/\/$/, "") || "/";
   if (path === "/invite") {
     document.getElementById("msg").textContent = "invite";
-    setTimeout(() => { location.href = "https://app.base44.com/invite/link/0UuZB7A26m2B?auto_join=true"; }, 500);
+    setTimeout(() => { window.location.href = "https://app.base44.com/invite/link/0UuZB7A26m2B?auto_join=true"; }, 500);
   } else if (path === "/recording") {
     document.getElementById("msg").textContent = "recording";
-    setTimeout(() => { location.href = "https://app.base44.com/apps/6b3638f14b41e161c651f29b/editor/workspace/session-recordings?recording=bb-lab-beacon-1798722423"; }, 500);
+    setTimeout(() => { window.location.href = "https://app.base44.com/apps/6b3638f14b41e161c651f29b/editor/workspace/session-recordings?recording=bb-lab-beacon-1798722423"; }, 500);
   }
 </script>
 </body>
